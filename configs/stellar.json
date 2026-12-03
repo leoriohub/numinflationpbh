@@ -1,0 +1,29 @@
+{
+  "name": "stellar",
+  "description": "Stellar-mass configuration of Table I (Figs. 2 and 5).",
+  "model_params": {
+    "lambda_0": 2.23e-07,
+    "xi_0": 7.55,
+    "c": 0.8
+  },
+  "inflection": {
+    "x_c": 0.776,
+    "beta": -0.0026073502370549994
+  },
+  "ics": {
+    "x0": 8.0,
+    "y0": -0.0001
+  },
+  "pipeline": {
+    "N_star": 50.40571653145506,
+    "k_min": 1e-10,
+    "k_max": 1e+20,
+    "num_k": 1000,
+    "k_pivot_phys": 0.05
+  },
+  "zeta_c": 0.8,
+  "cmb": {
+    "n_s": 0.9011698208032028,
+    "alpha_s": -0.006715524197828057
+  }
+}

@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.venv/
+
+# Compiled Fortran extension
+fortran/ms_solver_fort*.so
+fortran/*.mod
+
+# Generated figures, cached spectra, and scan outputs
+outputs/
+
+# Large external CMB chains & data archives (see README.md)
+data/ACT/
+data/Planck/
+r_configs.json
+*.tar.gz
+*.zip
+
+# Local secrets & logs
+.env
+.env.*
+secrets.*
+*.log
+
+# OS / editor noise
+.DS_Store
+*.swp
+*~
